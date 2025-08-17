@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Breakfast Choices</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='index.css') }}"
+    />
+  </head>
+  <body>
+    <h1>Breakfast Choices</h1>
+    <form method="POST" action="/submit">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <h2>Choose your breakfast options:</h2>
+      <input type="checkbox" name="choices" value="Pancakes" /> Pancakes<br />
+      <input type="checkbox" name="choices" value="Waffles" /> Waffles<br />
+      <input type="checkbox" name="choices" value="French Toast" /> French
+      Toast<br />
+      <input type="checkbox" name="choices" value="Eggs" /> Eggs<br />
+      <input type="checkbox" name="choices" value="Bacon" /> Bacon<br />
+      <input type="checkbox" name="choices" value="Sausage" /> Sausage<br />
+      <input type="checkbox" name="choices" value="Fruit" /> Fruit<br />
+      <input type="checkbox" name="choices" value="Yogurt" /> Yogurt<br />
+      <input type="checkbox" name="choices" value="Cereal" /> Cereal<br />
+      <input type="checkbox" name="choices" value="Coffee" /> Coffee<br />
+      <input type="checkbox" name="choices" value="Tea" /> Tea<br />
+      <input type="checkbox" name="choices" value="Juice" /> Juice<br />
+      <br />
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

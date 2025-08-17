@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Breakfast Choices Results</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='results.css') }}"
+    />
+  </head>
+  <body>
+    <h1>Breakfast Choices Results</h1>
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Choices</th>
+      </tr>
+      {% for result in results %}
+      <tr>
+        <td>{{ result[0] }}</td>
+        <td>
+          <ul>
+            {% for choice in result[1] %}
+            <li>{{ choice }}</li>
+            {% endfor %}
+          </ul>
+        </td>
+      </tr>
+      {% endfor %}
+    </table>
+  </body>
+</html>
